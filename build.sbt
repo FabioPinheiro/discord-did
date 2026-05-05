@@ -57,7 +57,7 @@ lazy val V = new {
   val zioHttp = "3.4.1"
   val zioConfig = "4.0.6"
   val jda = "6.0.0" // "5.6.1"
-  val scalaDID = "0.1.0-M41"
+  val scalaDID = "0.1.0-M47"
 }
 lazy val D = new {
   val zio = Def.setting("dev.zio" %% "zio" % V.zio)
